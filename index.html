@@ -1,555 +1,654 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
- 
-<title>Rayavarapu Shiny | IT Developer Portfolio</title>
+
+<title>Rayavarapu Shiny | Software Developer</title>
+
+<meta name="description" content="Rayavarapu Shiny - Information Technology Student, Aspiring Software Engineer and Full Stack Developer.">
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Segoe UI,Arial,sans-serif;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
 }
 
-body{
-    background:linear-gradient(135deg,#e8f5e9,#f5f7fa);
-    padding:30px;
-    color:#333;
+body {
+    background: #f4f7fb;
+    color: #263238;
+    line-height: 1.7;
 }
 
-.resume{
-    max-width:1100px;
-    margin:auto;
-    background:white;
-    border-radius:18px;
-    overflow:hidden;
-    box-shadow:0 15px 40px rgba(0,0,0,.15);
+/* NAVIGATION */
+
+nav {
+    background: #101c35;
+    padding: 17px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
-.banner{
-    height:170px;
-    background:linear-gradient(135deg,#1b5e20,#66bb6a,#a5d6a7);
+nav h2 {
+    color: #55e6c1;
+    font-size: 25px;
 }
 
-.profile{
-    text-align:center;
-    margin-top:-80px;
-    padding-bottom:25px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
 }
 
-.profile img{
-    width:150px;
-    height:150px;
-    border-radius:50%;
-    border:6px solid white;
-    object-fit:cover;
-    box-shadow:0 5px 20px rgba(0,0,0,.2);
+nav a:hover {
+    color: #55e6c1;
 }
 
-.profile h1{
-    margin-top:12px;
-    color:#1b5e20;
-    font-size:32px;
+/* HERO */
+
+.hero {
+    background: linear-gradient(135deg, #101c35, #174b68);
+    color: white;
+    padding: 85px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
 }
 
-.profile h3{
-    color:#666;
-    font-weight:500;
+.hero-text {
+    max-width: 620px;
 }
 
-.buttons{
-    margin-top:15px;
+.hero h1 {
+    font-size: 45px;
+    margin: 10px 0;
 }
 
-.btn{
-    display:inline-block;
-    background:#2e7d32;
-    color:white;
-    padding:10px 18px;
-    margin:5px;
-    border-radius:6px;
-    text-decoration:none;
-    font-weight:500;
+.hero h1 span {
+    color: #55e6c1;
 }
 
-.btn:hover{
-    background:#1b5e20;
+.hero h3 {
+    color: #55e6c1;
+    font-size: 21px;
 }
 
-.layout{
-    display:grid;
-    grid-template-columns:320px 1fr;
+.hero p {
+    margin: 20px 0;
+    color: #e0eaf0;
 }
 
-.sidebar{
-    background:#1b5e20;
-    color:white;
-    padding:30px;
+.hero img {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #55e6c1;
+    box-shadow: 0 10px 30px #0005;
 }
 
-.sidebar h2{
-    margin:20px 0 12px;
+.btn {
+    display: inline-block;
+    background: #55e6c1;
+    color: #101c35;
+    padding: 11px 23px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+    transition: .3s;
 }
 
-.sidebar p{
-    margin:12px 0;
-    line-height:1.5;
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
 }
 
-.sidebar a{
-    color:white;
-    text-decoration:none;
+.btn-outline {
+    background: transparent;
+    color: white;
+    border: 2px solid #55e6c1;
 }
 
-.sidebar a:hover{
-    text-decoration:underline;
+/* COMMON SECTIONS */
+
+section {
+    padding: 65px 9%;
 }
 
-.sidebar ul{
-    padding-left:20px;
+.section-title {
+    text-align: center;
+    font-size: 31px;
+    color: #101c35;
+    margin-bottom: 35px;
 }
 
-.sidebar li{
-    margin:8px 0;
+.section-title span {
+    color: #13a987;
 }
 
-.skill{
-    margin:14px 0;
+/* ABOUT */
+
+.about {
+    background: white;
+    text-align: center;
 }
 
-.bar{
-    height:8px;
-    background:#ffffff44;
-    border-radius:10px;
-    margin-top:5px;
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    color: #526174;
 }
 
-.fill{
-    height:8px;
-    background:white;
-    border-radius:10px;
+/* SKILLS */
+
+.skills {
+    background: #f4f7fb;
 }
 
-.content{
-    padding:30px;
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
 }
 
-.card{
-    background:#f8fbf8;
-    border-left:5px solid #66bb6a;
-    padding:20px;
-    border-radius:10px;
-    margin-bottom:20px;
+.skill-card {
+    background: white;
+    padding: 22px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0000000c;
+    font-weight: 600;
+    transition: .3s;
 }
 
-.card h2{
-    color:#1b5e20;
-    margin-bottom:12px;
+.skill-card:hover {
+    transform: translateY(-6px);
+    color: #13a987;
 }
 
-.card p{
-    line-height:1.7;
+/* EDUCATION */
+
+.education {
+    background: white;
 }
 
-.card ul{
-    padding-left:20px;
+.edu-card {
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 22px;
+    background: #f4f7fb;
+    border-left: 5px solid #13a987;
+    border-radius: 8px;
 }
 
-.card li{
-    margin:10px 0;
+.edu-card h3 {
+    color: #101c35;
 }
 
-table{
-    width:100%;
-    border-collapse:collapse;
+.edu-card p {
+    color: #637083;
 }
 
-th{
-    background:#66bb6a;
-    color:white;
+/* PROJECTS */
+
+.projects {
+    background: #f4f7fb;
 }
 
-th,td{
-    border:1px solid #ddd;
-    padding:12px;
-    text-align:left;
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
 }
 
-.project{
-    background:white;
-    padding:18px;
-    margin:12px 0;
-    border-radius:8px;
-    box-shadow:0 3px 10px rgba(0,0,0,.08);
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0000000c;
+    transition: .3s;
+    border-top: 4px solid #13a987;
 }
 
-.project h3{
-    color:#2e7d32;
-    margin-bottom:8px;
+.project-card:hover {
+    transform: translateY(-7px);
 }
 
-.footer{
-    text-align:center;
-    background:#1b5e20;
-    color:white;
-    padding:16px;
+.project-card h3 {
+    color: #13a987;
+    margin-bottom: 12px;
 }
 
-@media(max-width:800px){
+.project-card p {
+    color: #637083;
+    margin-bottom: 15px;
+}
 
-    body{
-        padding:10px;
+.project-card a {
+    color: #087e68;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+
+.main-project {
+    border-top: 5px solid #174b68;
+}
+
+/* OBJECTIVE */
+
+.objective {
+    background: white;
+    text-align: center;
+}
+
+.objective p {
+    max-width: 800px;
+    margin: auto;
+    color: #526174;
+}
+
+/* INTERESTS */
+
+.interests {
+    background: #f4f7fb;
+    text-align: center;
+}
+
+.interest-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.interest-tags span {
+    background: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    box-shadow: 0 3px 10px #0000000c;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #101c35;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+.contact a:not(.btn) {
+    color: #55e6c1;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091326;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
     }
 
-    .layout{
-        grid-template-columns:1fr;
+    nav div {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .sidebar{
-        padding:25px;
+    nav a {
+        margin: 5px 9px;
     }
 
-    .content{
-        padding:20px;
+    .hero {
+        text-align: center;
+        justify-content: center;
+        padding: 60px 6%;
     }
 
-    table{
-        font-size:13px;
+    .hero h1 {
+        font-size: 32px;
     }
 
-    .profile h1{
-        font-size:26px;
+    .hero img {
+        width: 180px;
+        height: 180px;
     }
+
+    section {
+        padding: 50px 6%;
+    }
+
 }
+
 </style>
+
 </head>
 
 <body>
 
-<div class="resume">
+<!-- NAVIGATION -->
 
-<!-- HEADER -->
+<nav>
 
-<div class="banner"></div>
+<h2>Shiny.</h2>
 
-<div class="profile">
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<header class="hero">
+
+<div class="hero-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Rayavarapu <span>Shiny</span></h1>
+
+<h3>IT Student | Aspiring Software Engineer</h3>
+
+<p>
+Passionate about Software Development, Full Stack Development,
+Artificial Intelligence and building real-world applications.
+I enjoy learning new technologies and solving problems.
+</p>
+
+<a href="#projects" class="btn">View My Projects</a>
+
+<a href="mailto:shiny.rayavarapu@gmail.com"
+class="btn btn-outline">Contact Me</a>
+
+</div>
 
 <img src="shiny.png" alt="Rayavarapu Shiny">
 
-<h1>Rayavarapu Shiny</h1>
+</header>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="section-title">About <span>Me</span></h2>
+
+<p>
+I am a passionate B.Tech Information Technology student
+interested in Full Stack Development and Software Engineering.
+I have hands-on experience developing projects using Java,
+Python, React.js, Flutter, Firebase and MySQL.
+I enjoy solving problems, exploring new technologies
+and building practical applications.
+I am currently looking for opportunities to begin my career
+as a Software Developer and grow as a technology professional.
+</p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+<h2 class="section-title">Technical <span>Skills</span></h2>
+
+<div class="skill-grid">
+
+<div class="skill-card">☕ Java</div>
+<div class="skill-card">🐍 Python</div>
+<div class="skill-card">💻 C Programming</div>
+<div class="skill-card">🌐 HTML & CSS</div>
+<div class="skill-card">⚡ JavaScript</div>
+<div class="skill-card">⚛️ React.js</div>
+<div class="skill-card">🍃 Spring Boot</div>
+<div class="skill-card">🗄️ MySQL</div>
+<div class="skill-card">🔥 Firebase</div>
+<div class="skill-card">📱 Flutter</div>
+<div class="skill-card">🚀 FastAPI</div>
+<div class="skill-card">📊 SQL</div>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section class="education" id="education">
+
+<h2 class="section-title">My <span>Education</span></h2>
+
+<div class="edu-card">
 
 <h3>B.Tech - Information Technology</h3>
 
-<div class="buttons">
+<p>Seshadri Rao Gudlavalleru Engineering College</p>
 
-<a class="btn"
-href="https://github.com/rayavarapu-shiny"
-target="_blank">
-GitHub
-</a>
+<p>2023 - 2027 | CGPA: 8.21</p>
 
-<a class="btn"
-href="mailto:shiny.rayavarapu@gmail.com">
-Contact Me
-</a>
+</div>
+
+<div class="edu-card">
+
+<h3>Intermediate - MPC</h3>
+
+<p>APSWRS Junior College Girls, Moturu</p>
+
+<p>2021 - 2023</p>
+
+</div>
+
+<div class="edu-card">
+
+<h3>SSC</h3>
+
+<p>K.V.S.M.Z.P.H, Zamigolvepalli</p>
+
+<p>Completed School Education</p>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+
+<h2 class="section-title">My <span>Projects</span></h2>
+
+<div class="project-grid">
+
+<!-- EV SMARTCHARGE -->
+
+<div class="project-card main-project">
+
+<h3>⚡ EV SmartCharge</h3>
+
+<p>
+Smart EV Charging Allocation and Real-Time Queue
+Management System. This application helps manage
+electric vehicle charging requests, charging stations
+and queue information efficiently.
+</p>
+
+<p><b>Technologies:</b> Python, FastAPI, MySQL, REST API</p>
+
+<a href="https://github.com/rayavarapu-shiny"
+target="_blank">GitHub Profile →</a>
+
+</div>
+
+<!-- LOCALSKILLS4HIRE -->
+
+<div class="project-card">
+
+<h3>🚀 LocalSkills4Hire</h3>
+
+<p>
+A micro-job platform connecting local service providers
+with customers to find and offer nearby job opportunities.
+Designed to make local service discovery easier.
+</p>
+
+<p><b>Technologies:</b> Flutter, Firebase</p>
+
+<a href="https://github.com/rayavarapu-shiny"
+target="_blank">GitHub Profile →</a>
+
+</div>
+
+<!-- STYLEFIT -->
+
+<div class="project-card">
+
+<h3>👗 StyleFit - AI Virtual Trial Room</h3>
+
+<p>
+An AI-based virtual trial room concept designed to
+help users explore clothing digitally through an
+interactive interface.
+</p>
+
+<p><b>Technologies:</b> Web Technologies</p>
+
+<a href="https://github.com/rayavarapu-shiny/stylefit"
+target="_blank">View Project →</a>
+
+</div>
+
+<!-- HDI PREDICTOR -->
+
+<div class="project-card">
+
+<h3>🌍 HDI Predictor</h3>
+
+<p>
+An application focused on analyzing Human Development
+Index factors and presenting meaningful information
+through a user-friendly interface.
+</p>
+
+<p><b>Technologies:</b> Project Technologies</p>
+
+<a href="https://github.com/rayavarapu-shiny/HDI-Predictor"
+target="_blank">View Project →</a>
 
 </div>
 
 </div>
 
+</section>
 
-<div class="layout">
+<!-- CAREER OBJECTIVE -->
 
-<!-- SIDEBAR -->
+<section class="objective">
 
-<div class="sidebar">
+<h2 class="section-title">Career <span>Objective</span></h2>
 
-<h2>Contact</h2>
+<p>
+To start my professional career in the IT industry where
+I can apply my programming knowledge, improve my technical
+skills, learn new technologies and contribute to real-world
+software development projects.
+</p>
 
-<p>📧
+</section>
+
+<!-- CAREER INTERESTS -->
+
+<section class="interests">
+
+<h2 class="section-title">Career <span>Interests</span></h2>
+
+<div class="interest-tags">
+
+<span>Software Development</span>
+<span>Full Stack Development</span>
+<span>Web Development</span>
+<span>Artificial Intelligence</span>
+<span>Cloud Technologies</span>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Get In <span>Touch</span></h2>
+
+<p>Interested in working together? Feel free to contact me.</p>
+
+<p>
+📧 Email:
 <a href="mailto:shiny.rayavarapu@gmail.com">
 shiny.rayavarapu@gmail.com
 </a>
 </p>
 
-<p>📱 +91 8688890073</p>
-
 <p>📍 Andhra Pradesh, India</p>
 
-<p>🌐
+<p>
+💻 GitHub:
 <a href="https://github.com/rayavarapu-shiny"
-target="_blank">
-github.com/rayavarapu-shiny
-</a>
+target="_blank">Visit My GitHub</a>
 </p>
 
-
-<h2>Technical Skills</h2>
-
-<div class="skill">
-Java
-<div class="bar">
-<div class="fill" style="width:85%"></div>
-</div>
-</div>
-
-<div class="skill">
-Python
-<div class="bar">
-<div class="fill" style="width:85%"></div>
-</div>
-</div>
-
-<div class="skill">
-HTML / CSS
-<div class="bar">
-<div class="fill" style="width:90%"></div>
-</div>
-</div>
-
-<div class="skill">
-JavaScript
-<div class="bar">
-<div class="fill" style="width:75%"></div>
-</div>
-</div>
-
-<div class="skill">
-React
-<div class="bar">
-<div class="fill" style="width:70%"></div>
-</div>
-</div>
-
-<div class="skill">
-MySQL
-<div class="bar">
-<div class="fill" style="width:80%"></div>
-</div>
-</div>
-
-
-<h2>Languages</h2>
-
-<ul>
-<li>English</li>
-<li>Telugu</li>
-</ul>
-
-
-<h2>Hobbies</h2>
-
-<ul>
-<li>Coding</li>
-<li>Music</li>
-<li>Painting</li>
-<li>Learning New Technologies</li>
-</ul>
-
-</div>
-
-
-<!-- MAIN CONTENT -->
-
-<div class="content">
-
-
-<!-- ABOUT -->
-
-<div class="card">
-
-<h2>About Me</h2>
-
-<p>
-I am a B.Tech Information Technology student interested in
-software development and modern web technologies. I enjoy
-building practical applications using Java, Python, React,
-JavaScript and MySQL while continuously improving my
-programming and problem-solving skills.
-</p>
-
-</div>
-
-
-<!-- CAREER OBJECTIVE -->
-
-<div class="card">
-
-<h2>Career Objective</h2>
-
-<p>
-Passionate Information Technology student seeking an
-opportunity to apply my programming and problem-solving
-skills while learning new technologies and contributing
-to innovative software solutions.
-</p>
-
-</div>
-
-
-<!-- EDUCATION -->
-
-<div class="card">
-
-<h2>Education</h2>
-
-<table>
-
-<tr>
-<th>Qualification</th>
-<th>Institution</th>
-</tr>
-
-<tr>
-<td>B.Tech (IT)</td>
-<td>
-Sheshadri Rao Gudlavalleru Engineering College
-</td>
-</tr>
-
-<tr>
-<td>Intermediate (MPC)</td>
-<td>
-APSWRS Junior College Girls, Moturu
-</td>
-</tr>
-
-<tr>
-<td>SSC</td>
-<td>
-K.V.S.M.Z.P.H. Zamigolvepalli
-</td>
-</tr>
-
-</table>
-
-</div>
-
-
-<!-- PROJECTS -->
-
-<div class="card">
-
-<h2>Projects</h2>
-
-
-<div class="project">
-
-<h3>🚀 HDI Predictor</h3>
-
-<p>
-A project focused on analyzing Human Development Index
-factors and presenting meaningful results through a
-user-friendly application.
-</p>
-
-<br>
-
-<a class="btn"
-href="https://github.com/rayavarapu-shiny/HDI-Predictor"
-target="_blank">
-View Project
+<a href="mailto:shiny.rayavarapu@gmail.com" class="btn">
+Say Hello
 </a>
 
-</div>
-
-
-<div class="project">
-
-<h3>👗 StyleFit – AI Virtual Trial Room</h3>
-
-<p>
-A virtual trial room project designed to allow users to
-explore clothing digitally using a web-based interface.
-</p>
-
-<br>
-
-<a class="btn"
-href="https://github.com/rayavarapu-shiny/stylefit"
-target="_blank">
-View Project
-</a>
-
-</div>
-
-
-<div class="project">
-
-<h3>🌐 Personal Portfolio Website</h3>
-
-<p>
-Responsive personal portfolio website developed using
-HTML and CSS to showcase my skills, education and projects.
-</p>
-
-<br>
-
-<a class="btn"
-href="https://github.com/rayavarapu-shiny/My-Website"
-target="_blank">
-View Project
-</a>
-
-</div>
-
-</div>
-
-
-<!-- STRENGTHS -->
-
-<div class="card">
-
-<h2>Strengths</h2>
-
-<ul>
-
-<li>Quick Learner</li>
-
-<li>Hard Working</li>
-
-<li>Positive Attitude</li>
-
-<li>Problem Solving</li>
-
-<li>Team Player</li>
-
-</ul>
-
-</div>
-
-
-<!-- CAREER INTEREST -->
-
-<div class="card">
-
-<h2>Career Interests</h2>
-
-<p>
-Software Development, Web Development, Full Stack
-Development, Artificial Intelligence and Cloud Technologies.
-</p>
-
-</div>
-
-
-</div>
-
-</div>
-
+</section>
 
 <!-- FOOTER -->
 
-<div class="footer">
+<footer>
 
-© 2026 Rayavarapu Shiny | IT Developer Portfolio
+© 2026 Rayavarapu Shiny | Software Developer
 
-</div>
-
-</div>
+</footer>
 
 </body>
+
 </html>
